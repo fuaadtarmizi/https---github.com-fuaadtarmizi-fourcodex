@@ -7,7 +7,7 @@ const Footer: React.FC = () => {
       <div className="max-w-7xl mx-auto">
         <div className="grid grid-cols-1 md:grid-cols-4 gap-24 mb-24">
           <div className="md:col-span-1 space-y-8">
-            <div className="text-2xl font-black tracking-tighter uppercase italic text-white">PetalCode</div>
+            <div className="text-2xl font-black tracking-tighter text-white">FourCodex</div>
             <p className="text-slate-600 text-[10px] font-bold uppercase tracking-[0.2em] leading-loose">
               High-performance engineering studio. Based globally, operating in the future.
             </p>
@@ -25,9 +25,9 @@ const Footer: React.FC = () => {
           <div>
             <h4 className="text-[10px] font-black uppercase tracking-[0.3em] text-white mb-8">Social</h4>
             <ul className="space-y-4 text-[10px] font-bold text-slate-500 uppercase tracking-widest">
-              <li><a href="#" className="hover:text-[#c5a059] transition-colors">Twitter</a></li>
-              <li><a href="#" className="hover:text-[#c5a059] transition-colors">LinkedIn</a></li>
-              <li><a href="#" className="hover:text-[#c5a059] transition-colors">Behance</a></li>
+              <li><a href="https://www.instagram.com/fuaadtarmizi/" className="hover:text-[#c5a059] transition-colors">instagram</a></li>
+              <li><a href="https://www.threads.com/@fuaadtarmizi" className="hover:text-[#c5a059] transition-colors">threads</a></li>
+              <li><a href="https://wa.me/60147585029?text=fourcodex" className="hover:text-[#c5a059] transition-colors">whatsapp</a></li>
             </ul>
           </div>
 
@@ -50,11 +50,11 @@ const Footer: React.FC = () => {
 
         <div className="pt-12 border-t border-white/5 flex flex-col md:flex-row justify-between items-center gap-8">
           <div className="text-[10px] font-black uppercase tracking-[0.5em] text-slate-700">
-            © {new Date().getFullYear()} PetalCode
+            © 2025 FourCodex | Fuad Tarmizi
           </div>
           <div className="flex items-center space-x-12">
-             <span className="text-[10px] font-black uppercase tracking-[0.3em] text-slate-700">Digital Craftsmanship</span>
-             <span className="text-[10px] font-black uppercase tracking-[0.3em] text-slate-700 italic">Est. 2021</span>
+             <span className="text-[10px] font-black uppercase tracking-[0.3em] text-slate-700">Digital Solution</span>
+             <span className="text-[10px] font-black uppercase tracking-[0.3em] text-slate-700 italic">Est. 2025</span>
           </div>
         </div>
       </div>
