@@ -39,7 +39,7 @@ const Hero: React.FC = () => {
           <div className="absolute inset-0 z-0">
             <div className="absolute inset-0 bg-gradient-to-r from-[#111] via-transparent to-transparent z-10 lg:w-1/2"></div>
             <img 
-              src="./image/bg.jpg" 
+              src="/image/bg.jpg" 
               alt="Engineering" 
               className="w-full h-full object-cover opacity-30 grayscale"
             />
